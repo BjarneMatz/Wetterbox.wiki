@@ -1,0 +1,1 @@
+Wetterbox ist ein kleines Hobby Projekt von mir. Primär ist mein Ziel, meine Fähigkeiten in Python, C++ und Webentwicklung zu vertiefen. Nebenbei entsteht dadurch ein praktischer Begleiter für zu Hause, der immer das aktuelle Wetter meldet und für weitere Verarbeitung und Analyse speichert.
